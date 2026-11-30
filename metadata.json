@@ -1,0 +1,6 @@
+{
+  "name": "RastaLink PK — Live Location & Route Finder",
+  "description": "Consent-based Pakistani phone number live location sharing, real-time GPS tracking on map, and turn-by-turn route finder.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
